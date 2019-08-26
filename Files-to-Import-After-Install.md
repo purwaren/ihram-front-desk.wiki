@@ -1,1 +1,0 @@
-Download file master data [di sini](https://drive.google.com/open?id=1GixGyZj9hxUG2ABQe1mLuK1d7ilNYefh)
