@@ -1,7 +1,7 @@
 ### Aktiva
 1111.003 - Front Office (manually added)<br>
 1121.0xx - Bank xx (bank account used to receive money)<br>
-1132.001 - Piutang lain-lain
+1132.001 - Piutang lain-lain<br>
 1172.000 - Deposit Customer (manually added)
 ### Passiva
 2121.002 - DP Kamar (manually added)
