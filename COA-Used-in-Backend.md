@@ -1,4 +1,5 @@
 ### Aktiva
+1111.001 - Kas Kecil (for change account if cash method used)<br>
 1111.003 - Front Office (manually added)<br>
 1121.0xx - Bank xx (bank account used to receive money)<br>
 1132.001 - Piutang lain-lain<br>
